@@ -1,6 +1,6 @@
 # Settings reference
 
-Open the settings from the app icon, or with the **gear** on the keyboard toolbar. Every page shows the live keyboard at the bottom.
+Open the settings from the app icon, or with the **gear** on the keyboard toolbar. The look and feel pages (Themes, Keys & look, Lights, Vibration, Typing) show the live keyboard at the bottom.
 
 | Page | What is there |
 |---|---|

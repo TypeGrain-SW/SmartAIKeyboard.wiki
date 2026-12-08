@@ -3,7 +3,7 @@
 ## Themes
 There are **73 themes in 13 collections**, from single-colour and pastel to gradient, nature, fruit, gamer and pride themes, plus the essentials. **Material You** follows your wallpaper colours on Android 12 and newer.
 
-Pick one in **Settings > Themes**. The keyboard sits at the bottom of every settings page, so you see each change live.
+Pick one in **Settings > Themes**. The live keyboard sits at the bottom of the page, so you see each change at once.
 
 ## Keys & look
 - **Realistic mechanical keycaps:** keys drawn as real keycaps that travel down when pressed.
