@@ -9,5 +9,5 @@ Debug mode is for testers who help tune the keyboard. It is **off by default**; 
 - Uploads need a token with access to that private repository, so they work only for invited testers.
 
 ## Where the builds come from
-- **Dev builds** are debug APKs named `dev-<build number>`. They are published as releases of the private repository that Debug mode uses, not of this public one. Publishing them from CI is tracked in [#60](https://github.com/dm17ryk/SmartAIKeyboard/issues/60).
+- **Dev builds** are debug APKs named `dev-<build number>`. They are published as releases of the private repository that Debug mode uses, not of this public one. CI publishes one after every merge to master ([#62](https://github.com/dm17ryk/SmartAIKeyboard/issues/62)); a maintainer can also publish a branch build with `tools/publish_dev.sh`. Both are signed with the same debug key, so a phone moves between them as plain updates.
 - **Release builds** are signed by CI from tags named `vX.Y.Z`, and appear on this repository's [Releases page](https://github.com/dm17ryk/SmartAIKeyboard/releases).
