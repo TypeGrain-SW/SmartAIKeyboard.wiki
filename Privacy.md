@@ -9,6 +9,8 @@
 
 All of it lives in the app's private storage. **Dictionary & learning > Forget everything learned** erases the learned data. Uninstalling the app removes everything.
 
+**Known gap:** for now, Android's own device backup (to your Google account, or when you move to a new phone) still copies this data. [#71](https://github.com/dm17ryk/SmartAIKeyboard/issues/71) excludes it.
+
 ## What is never learned
 - Anything typed in **password** fields.
 - Anything typed in fields that ask for **private / incognito** input.

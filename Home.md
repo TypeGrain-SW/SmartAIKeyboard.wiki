@@ -1,6 +1,6 @@
 # Smart AI Keyboard
 
-An Android keyboard for **English, Russian and Hebrew**. It corrects typos and learns your words **on the phone**: no cloud, no account, and nothing you type leaves the device.
+An Android keyboard for **English, Russian and Hebrew**. It corrects typos and learns your words **on the phone**: no cloud and no account. What you type stays on the device unless you turn on the opt-in Debug mode for testers.
 
 It is free and open source, and it will be released on Google Play for free.
 

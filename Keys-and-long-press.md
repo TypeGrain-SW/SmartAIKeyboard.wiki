@@ -11,7 +11,7 @@
 - **Hold, then slide** to move the cursor through the text. This works when **Hold space to move the cursor** is on.
 
 ## Toolbar above the keys
-- **Emoji** opens the emoji panel, with categories and the emoji you used recently.
+- **Emoji** opens the emoji panel, with categories and the emoji you used recently. Hold an emoji to pick a skin tone; the keyboard remembers your choice.
 - **Gear** opens the keyboard settings.
 - **Hide** closes the keyboard.
 
