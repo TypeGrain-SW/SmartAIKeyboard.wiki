@@ -6,9 +6,9 @@
 - **Build it yourself:** see [[Building and contributing|Contributing]].
 
 ## Turn it on
-1. Open **Smart AI Keyboard** from the app list. The settings screen opens.
-2. Enable the keyboard in Android: **Settings > System > Keyboard > On-screen keyboard > Manage keyboards**, and switch on **Smart AI Keyboard**. The menu names differ a little between phones. Android shows its usual warning that a keyboard can read what you type. This keyboard keeps everything on the phone; see [[Privacy]].
-3. Select it: in any text field, tap the keyboard icon in the navigation bar, and pick **Smart AI Keyboard**.
+1. Open **Typegrain** from the app list. The settings screen opens.
+2. Enable the keyboard in Android: **Settings > System > Keyboard > On-screen keyboard > Manage keyboards**, and switch on **Typegrain**. The menu names differ a little between phones. Android shows its usual warning that a keyboard can read what you type. This keyboard keeps everything on the phone; see [[Privacy]].
+3. Select it: in any text field, tap the keyboard icon in the navigation bar, and pick **Typegrain**.
 
 ## First things to try
 - Type a word with a typo and press space, and it is corrected. Press **Backspace** right away to get your word back; the keyboard then remembers it.

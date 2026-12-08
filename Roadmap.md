@@ -14,7 +14,7 @@ The live plan is in the [milestones](https://github.com/dm17ryk/SmartAIKeyboard/
 | iOS | Jun 2027 | An iOS version |
 
 **Already done:**
-- the keyboard for three languages;
+- the keyboard with its first three languages;
 - on-device autocorrect with four levels, and learning from your typing;
 - 73 themes, mechanical keycaps, cases and lights;
 - the emoji panel and long-press accents;

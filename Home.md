@@ -1,6 +1,8 @@
-# Smart AI Keyboard
+<p align="center"><img src="https://raw.githubusercontent.com/dm17ryk/SmartAIKeyboard/master/docs/brand/logos/typegrain-logo-light-surface.svg" width="320" alt="Typegrain"></p>
 
-An Android keyboard for **English, Russian and Hebrew**. It corrects typos and learns your words **on the phone**: no cloud service of ours and no account. What you type stays on the device unless you turn on the opt-in Debug mode for testers.
+# Typegrain
+
+An Android keyboard for every language. English, Russian and Hebrew come first, and more languages are on the way. It corrects typos and learns your words **on the phone**: no cloud service of ours and no account. What you type stays on the device unless you turn on the opt-in Debug mode for testers.
 
 It is free and open source, and it will be released on Google Play for free.
 

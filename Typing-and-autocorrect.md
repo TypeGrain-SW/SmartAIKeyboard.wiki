@@ -1,6 +1,6 @@
 # Typing and autocorrect
 
-All correction runs **on the phone**. It uses dictionaries for English, Russian and Hebrew, a model of which word follows which, the layout of the keys, and the words you type yourself.
+All correction runs **on the phone**. It uses a dictionary for each language (English, Russian and Hebrew so far), a model of which word follows which, the layout of the keys, and the words you type yourself.
 
 ## What happens when you type
 - Letters build the current word. Suggestions show in the strip above the keys; tap one to use it.
