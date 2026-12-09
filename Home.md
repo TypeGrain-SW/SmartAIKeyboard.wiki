@@ -1,4 +1,4 @@
-<p align="center"><img src="https://raw.githubusercontent.com/dm17ryk/SmartAIKeyboard/master/docs/brand/logos/typegrain-logo-light-surface.svg" width="320" alt="Typegrain"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/dm17ryk/SmartAIKeyboard/master/docs/brand/social/typegrain-social-preview.png" width="100%" alt="Typegrain: autocorrect that learns on your phone"></p>
 
 # Typegrain
 
