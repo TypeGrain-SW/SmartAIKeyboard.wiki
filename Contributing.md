@@ -1,3 +1,5 @@
+**English** · [[Русский|Contributing-ru]] · [[עברית|Contributing-he]]
+
 # Building and contributing
 
 ## Build
@@ -14,12 +16,17 @@ On Windows, write `sdk.dir` in `local.properties` with forward slashes, for exam
 - **Every change starts with an issue.** Use the [Bug or Feature form](https://github.com/dm17ryk/SmartAIKeyboard/issues/new/choose).
 - Each issue has labels for **type** (`type: bug`, `type: feature`, and so on), **area**, **priority** and **effort** (`effort: S/M/L`), and a **milestone**, which is its roadmap stage.
 - The [project board](https://github.com/users/dm17ryk/projects/6) shows each item's status (Backlog, Ready, In progress, In review, Done) and its planned dates.
+- Ideas and questions go to [Discussions](https://github.com/dm17ryk/SmartAIKeyboard/discussions).
 
 ## Pull requests
 1. Branch from `master`, named `feat/...`, `fix/...` or `docs/...`.
 2. Open a PR whose description says `Closes #N`, and give it the issue's milestone and labels.
 3. CI runs the unit tests and builds a debug APK. A code review must pass on the latest commit.
 4. When both pass and every review thread is resolved, the PR is squash-merged.
+
+## Documentation
+- The README comes in three languages: `README.md`, `README.ru.md` and `README.he.md`. Change all three together.
+- Each wiki page has a Russian (`-ru`) and a Hebrew (`-he`) version. Hebrew pages are wrapped in `<div dir="rtl">`.
 
 ## Ground rules
 - Ideas from other keyboards are welcome. Their code, assets, names and texts are not: everything here is written from scratch.
