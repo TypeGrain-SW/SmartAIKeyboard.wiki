@@ -10,7 +10,7 @@ Debug mode is for testers who help tune the keyboard. It is **off by default**; 
 - The logs go to the developer through the crash relay, once a day when the keyboard closes, on Wi-Fi or another unmetered network, into a folder named after a random **install id**, not after you or your phone. No GitHub token is needed for this. The logs waiting on the phone take at most 10 MB.
 - Logs are checked automatically by Typegrain's engine-debugging script. The developer does not read them; an AI agent looks only at the entries around a mistake the script found. They are deleted after 30 days.
 - Turning it off stops the full log and deletes its logs not sent yet. **Anonymous typing stats**, if you turned them on in Help & feedback, go on.
-- While it is on, new **dev builds** install by themselves when the keyboard closes, from the crash relay, with no token.
+- While it is on, new **dev builds** from the crash relay install by themselves when the keyboard closes, with no token, but only over a dev build. An app installed from a release build does not take them; the page then says "Dev builds install only over a dev build".
 
 ## The page
 **Settings > Debug** has:
@@ -30,7 +30,7 @@ With Debug mode on, the **Try typing here** field on the Settings home page has 
 - The token is stored **encrypted** with a key from the Android Keystore that cannot be copied off the phone ([#104](https://github.com/TypeGrain-SW/SmartAIKeyboard/issues/104)). A token saved by an older build is encrypted the first time it is used.
 - Settings never shows the saved token: the field's hint shows only its last characters. Type a new token and tap **Save token** to replace it; **Delete token** removes it and its key.
 - After a factory reset or a move to another phone, the saved token cannot be read any more. Settings says so; type the token again.
-- The check for test builds on GitHub runs whenever a token is saved, even with Debug mode off. Debug mode off stops dev builds from the relay; **Delete token** stops those from GitHub.
+- The check for test builds on GitHub runs whenever a token is saved, even with Debug mode off: up to every 15 minutes, when the keyboard closes. Debug mode off stops dev builds from the relay; **Delete token** stops those from GitHub.
 
 ## Where the builds come from
 - **Dev builds** are debug APKs named `dev-<build number>-<commit>`. CI publishes one after every merge to master, to the crash relay and as a release of the developer's private repository, not of this public one; a maintainer can also publish a branch build with `tools/publish_dev.sh`. They are signed with the developer's dev key, not the release key, so a dev build and a release build cannot update each other: to change from one to the other, uninstall the app first, which deletes its settings and dictionaries.

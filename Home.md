@@ -6,7 +6,7 @@
 
 Typegrain is an Android keyboard for every language, like any other keyboard on your phone. English, Russian and Hebrew are the first languages with their own keys and dictionaries, and more are on the way.
 
-It corrects typos and learns your words **on the phone**. There is no account and no cloud service of ours. What you type stays on the phone.
+It corrects typos and learns your words **on the phone**. There is no account, and no cloud service of ours unless you send a crash report or feedback, or turn on the opt-in typing logs. What you type stays on the phone, unless you turn on Debug mode or **Also send corrected words**.
 
 It is free, and its source code is public under the [PolyForm Noncommercial License 1.0.0](https://github.com/TypeGrain-SW/SmartAIKeyboard/blob/master/LICENSE): it is source-available, not open source. Personal and other noncommercial use is free; commercial use needs a [license from the author](https://github.com/TypeGrain-SW/SmartAIKeyboard/blob/master/COMMERCIAL.md). It will be released on Google Play for free. The Google Play build has no Debug mode and does not update itself: Google Play updates it.
 

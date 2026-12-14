@@ -33,7 +33,7 @@ The look pages (Themes, Background, Keys & look, Lights, Sound & vibration, Typi
 - **Glowing spectrum letters**.
 
 **Size**
-- **Large keys:** one tap sets the height to 130% and **Letter size** to 115%, for easier reading. Change the sliders from there as you like.
+- **Large keys:** one tap sets the height to 130%, turns on **Responsive keys** and sets **Letter size** to 115%, for easier reading. Change the sliders from there as you like.
 - **Keyboard height:** from 70% to 140%. Dragging the dots at the left of the toolbar changes the same height while you type.
 - **Responsive keys** (on by default): the keys grow and shrink with the height, and above 100% their letters, icons, emoji and long-press options grow too. Off: the keys keep their size, and a taller keyboard leaves room below them.
 - **Key width**, **Letter size**, **Space between keys** and **Key spring**.
