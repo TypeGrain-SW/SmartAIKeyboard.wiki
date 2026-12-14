@@ -22,7 +22,7 @@
 | **On-device AI** | האם הטלפון הזה יכול להריץ את המודל; ה-**Model** עם Download ו-Delete; **Try it** עם סגנון, שפה ואיפה להריץ (Auto, NPU, GPU, CPU); **Translation language packs** עם Download only on Wi-Fi, חיפוש, ו-Download או Delete לכל שפה. ראו [[תרגום וסגנון\|Translate-and-style-he]]. |
 | **Help & feedback** | **Feedback:** Report a bug, Request a feature, Post an idea, Ask a question. **Help:** דפים מהוויקי הזה. **Crash reports:** Offer to report crashes. **Legal:** Privacy policy, Terms of use. |
 | **Debug** | כבוי כברירת מחדל, לבודקים. ראו [[מצב ניפוי באגים וגרסאות פיתוח\|Debug-mode-and-dev-builds-he]]. |
-| **About** | מספר הגרסה וה-build, הרישיונות של הנתונים שמגיעים עם האפליקציה, והקישורים המשפטיים. |
+| **About** | מספר הגרסה וה-build, רישיון הקוד (PolyForm Noncommercial 1.0.0), הרישיונות של הנתונים שמגיעים עם האפליקציה, והקישורים המשפטיים. |
 
 ## ברירות מחדל שכדאי להכיר
 - Autocorrect: **Normal**.

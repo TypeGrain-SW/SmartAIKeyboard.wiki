@@ -20,7 +20,7 @@
 | **On-device AI** | Может ли этот телефон запустить модель; **Model** с Download и Delete; **Try it** с выбором стиля, языка и того, на чём запускать (Auto, NPU, GPU, CPU); **Translation language packs** с загрузкой только по Wi-Fi, поиском и Download или Delete для каждого языка. См. [[Перевод и стиль\|Translate-and-style-ru]]. |
 | **Help & feedback** | **Feedback:** Report a bug, Request a feature, Post an idea, Ask a question. **Help:** страницы этой вики. **Crash reports:** Offer to report crashes. **Legal:** Privacy policy, Terms of use. |
 | **Debug** | По умолчанию выключено, для тестировщиков. См. [[Режим отладки и тестовые сборки\|Debug-mode-and-dev-builds-ru]]. |
-| **About** | Версия и номер сборки, лицензии данных, которые идут вместе с приложением, и ссылки на юридические документы. |
+| **About** | Версия и номер сборки, лицензия кода (PolyForm Noncommercial 1.0.0), лицензии данных, которые идут вместе с приложением, и ссылки на юридические документы. |
 
 ## Что стоит знать о настройках по умолчанию
 - Autocorrect: **Normal**.

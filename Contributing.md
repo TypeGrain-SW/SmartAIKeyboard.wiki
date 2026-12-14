@@ -24,6 +24,10 @@ On Windows, write `sdk.dir` in `local.properties` with forward slashes, for exam
 3. CI runs the unit tests and builds a debug APK. A code review must pass on the latest commit.
 4. When both pass and every review thread is resolved, the PR is squash-merged.
 
+## License of contributions
+- Typegrain's code is source-available under the [PolyForm Noncommercial License 1.0.0](https://github.com/TypeGrain-SW/SmartAIKeyboard/blob/master/LICENSE), not open source. The author also offers [commercial licenses](https://github.com/TypeGrain-SW/SmartAIKeyboard/blob/master/COMMERCIAL.md).
+- A contribution is accepted only under a contributor license agreement (CLA), asked for in the pull request before it is merged. You keep the copyright in your contribution. See [CONTRIBUTING.md](https://github.com/TypeGrain-SW/SmartAIKeyboard/blob/master/CONTRIBUTING.md).
+
 ## Documentation
 - The README comes in three languages: `README.md`, `README.ru.md` and `README.he.md`. Change all three together.
 - Each wiki page has a Russian (`-ru`) and a Hebrew (`-he`) version. Hebrew pages are wrapped in `<div dir="rtl">`.

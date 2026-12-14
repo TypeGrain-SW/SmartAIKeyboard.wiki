@@ -8,7 +8,7 @@ Typegrain is an Android keyboard for every language, like any other keyboard on 
 
 It corrects typos and learns your words **on the phone**. There is no account and no cloud service of ours. What you type stays on the phone.
 
-It is free and open source, and it will be released on Google Play for free.
+It is free, and its source code is public under the [PolyForm Noncommercial License 1.0.0](https://github.com/TypeGrain-SW/SmartAIKeyboard/blob/master/LICENSE): it is source-available, not open source. Personal and other noncommercial use is free; commercial use needs a [license from the author](https://github.com/TypeGrain-SW/SmartAIKeyboard/blob/master/COMMERCIAL.md). It will be released on Google Play for free.
 
 ## Start here
 - [[Install and enable|Install-and-enable]]: get the app and switch it on.
@@ -35,4 +35,4 @@ It is free and open source, and it will be released on Google Play for free.
 | Translation | Many languages, on the phone |
 | Android | 7.0 and newer. The optional on-device AI model needs Android 14 and a 64-bit ARM phone. |
 | Network | Not needed for typing. See [[Privacy]] for the few things that go online, and when. |
-| Source | Open, in [this repository](https://github.com/dm17ryk/SmartAIKeyboard) |
+| Source | Public (source-available, PolyForm Noncommercial 1.0.0), in [this repository](https://github.com/dm17ryk/SmartAIKeyboard) |

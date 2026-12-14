@@ -26,6 +26,10 @@
 3. ה-CI מריץ את בדיקות היחידה ובונה APK מסוג debug. סקירת קוד חייבת לעבור על הקומיט האחרון.
 4. כששניהם עוברים וכל שרשורי הסקירה נסגרו, ה-PR ממוזג ב-squash.
 
+## רישיון התרומות
+- הקוד של Typegrain גלוי לכולם (source-available) תחת [PolyForm Noncommercial License 1.0.0](https://github.com/TypeGrain-SW/SmartAIKeyboard/blob/master/LICENSE), והוא לא קוד פתוח (open source). המחבר מציע גם [רישיונות מסחריים](https://github.com/TypeGrain-SW/SmartAIKeyboard/blob/master/COMMERCIAL.md).
+- תרומה מתקבלת רק לפי הסכם רישיון לתורמים (CLA), שמתבקש ב-pull request לפני המיזוג. זכויות היוצרים בתרומה נשארות שלכם. פרטים ב-[CONTRIBUTING.md](https://github.com/TypeGrain-SW/SmartAIKeyboard/blob/master/CONTRIBUTING.md).
+
 ## תיעוד
 - ה-README קיים בשלוש שפות: `README.md`, `README.ru.md` ו-`README.he.md`. שנו את שלושתם יחד.
 - לכל דף בוויקי יש גרסה ברוסית (`-ru`) וגרסה בעברית (`-he`). הדפים בעברית עטופים ב-`<div dir="rtl">`.

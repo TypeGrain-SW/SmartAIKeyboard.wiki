@@ -20,7 +20,7 @@ The look and feel pages (Themes, Background, Keys & look, Lights, Sound & vibrat
 | **On-device AI** | Whether this phone can run the model; the **Model** with Download and Delete; **Try it** with a style, a language and where to run it (Auto, NPU, GPU, CPU); **Translation language packs** with Download only on Wi-Fi, search, and Download or Delete for each language. See [[Translate and style\|Translate-and-style]]. |
 | **Help & feedback** | **Feedback:** Report a bug, Request a feature, Post an idea, Ask a question. **Help:** pages of this wiki. **Crash reports:** Offer to report crashes. **Legal:** Privacy policy, Terms of use. |
 | **Debug** | Off by default, for testers. See [[Debug mode and dev builds\|Debug-mode-and-dev-builds]]. |
-| **About** | Version and build number, the licenses of the data the app ships with, and the legal links. |
+| **About** | Version and build number, the code license (PolyForm Noncommercial 1.0.0), the licenses of the data the app ships with, and the legal links. |
 
 ## Defaults worth knowing
 - Autocorrect: **Normal**.

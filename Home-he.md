@@ -10,7 +10,7 @@ Typegrain היא מקלדת לאנדרואיד לכל השפות, כמו כל מ
 
 היא מתקנת שגיאות הקלדה ולומדת את המילים שלכם **על הטלפון**. אין חשבון, ואין לנו שירות ענן. מה שאתם מקלידים נשאר בטלפון.
 
-היא חינמית ובקוד פתוח, ותצא ב-Google Play בחינם.
+היא חינמית, וקוד המקור שלה גלוי לכולם תחת הרישיון [PolyForm Noncommercial License 1.0.0](https://github.com/TypeGrain-SW/SmartAIKeyboard/blob/master/LICENSE): הקוד גלוי (source-available), אבל הוא לא קוד פתוח (open source). שימוש אישי ושימוש לא מסחרי אחר הם בחינם, ושימוש מסחרי מחייב [רישיון מהמחבר](https://github.com/TypeGrain-SW/SmartAIKeyboard/blob/master/COMMERCIAL.md). היא תצא ב-Google Play בחינם.
 
 ## מתחילים כאן
 - [[התקנה והפעלה|Install-and-enable-he]]: מורידים את האפליקציה ומפעילים אותה.
@@ -37,6 +37,6 @@ Typegrain היא מקלדת לאנדרואיד לכל השפות, כמו כל מ
 | תרגום | הרבה שפות, על הטלפון |
 | אנדרואיד | 7.0 ומעלה. מודל ה-AI המקומי (אופציונלי) צריך Android 14 וטלפון ARM של 64 ביט. |
 | רשת | לא צריך אותה בשביל להקליד. בדף [[פרטיות\|Privacy-he]] מפורטים הדברים המעטים שעולים לאינטרנט, ומתי. |
-| קוד מקור | פתוח, [במאגר הזה](https://github.com/dm17ryk/SmartAIKeyboard) |
+| קוד מקור | גלוי לכולם (source-available, PolyForm Noncommercial 1.0.0), [במאגר הזה](https://github.com/dm17ryk/SmartAIKeyboard) |
 
 </div>

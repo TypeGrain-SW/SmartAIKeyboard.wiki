@@ -24,6 +24,10 @@
 3. CI запускает модульные тесты и собирает отладочный APK. Последний коммит должен пройти код-ревью.
 4. Когда и то и другое пройдено и все обсуждения в ревью закрыты, PR вливается через squash merge.
 
+## Лицензия вкладов
+- Код Typegrain открыт для чтения по лицензии [PolyForm Noncommercial License 1.0.0](https://github.com/TypeGrain-SW/SmartAIKeyboard/blob/master/LICENSE): это source-available, а не open source. Автор также выдаёт [коммерческие лицензии](https://github.com/TypeGrain-SW/SmartAIKeyboard/blob/master/COMMERCIAL.md).
+- Вклад принимается только по соглашению с участником (CLA), которое запрашивается в pull request до слияния. Авторские права на ваш вклад остаются за вами. Подробнее — в [CONTRIBUTING.md](https://github.com/TypeGrain-SW/SmartAIKeyboard/blob/master/CONTRIBUTING.md).
+
 ## Документация
 - README есть на трёх языках: `README.md`, `README.ru.md` и `README.he.md`. Меняйте все три вместе.
 - У каждой страницы вики есть русская (`-ru`) и ивритская (`-he`) версии. Страницы на иврите обёрнуты в `<div dir="rtl">`.
