@@ -1,6 +1,6 @@
 [[English|Home]] · **Русский** · [[עברית|Home-he]]
 
-<p align="center"><img src="https://raw.githubusercontent.com/dm17ryk/SmartAIKeyboard/master/docs/brand/social/typegrain-social-preview.png" width="100%" alt="Typegrain: autocorrect that learns on your phone"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/TypeGrain-SW/SmartAIKeyboard/master/docs/brand/social/typegrain-social-preview.png" width="100%" alt="Typegrain: autocorrect that learns on your phone"></p>
 
 # Typegrain
 
@@ -8,25 +8,25 @@ Typegrain — клавиатура для Android для любого языка
 
 Она исправляет опечатки и запоминает ваши слова **прямо на телефоне**. Нет ни учётной записи, ни нашего облачного сервиса. Всё, что вы набираете, остаётся на телефоне.
 
-Она бесплатная, а её исходный код открыт для чтения по лицензии [PolyForm Noncommercial License 1.0.0](https://github.com/TypeGrain-SW/SmartAIKeyboard/blob/master/LICENSE): это source-available, а не open source. Личное и другое некоммерческое использование бесплатно, для коммерческого нужна [лицензия от автора](https://github.com/TypeGrain-SW/SmartAIKeyboard/blob/master/COMMERCIAL.md). В Google Play она тоже выйдет бесплатно.
+Она бесплатная, а её исходный код открыт для чтения по лицензии [PolyForm Noncommercial License 1.0.0](https://github.com/TypeGrain-SW/SmartAIKeyboard/blob/master/LICENSE): это source-available, а не open source. Личное и другое некоммерческое использование бесплатно, для коммерческого нужна [лицензия от автора](https://github.com/TypeGrain-SW/SmartAIKeyboard/blob/master/COMMERCIAL.md). В Google Play она тоже выйдет бесплатно. В сборке для Google Play нет режима отладки, и она не обновляется сама: её обновляет Google Play.
 
 ## С чего начать
-- [[Установка и включение|Install-and-enable-ru]]: как получить приложение и включить его.
+- [[Установка и включение|Install-and-enable-ru]]: как получить приложение, включить его и обновлять.
 - [[Первые шаги|First-steps-ru]]: первые пять минут с клавиатурой.
-- [[Набор и автозамена|Typing-and-autocorrect-ru]]: как работают исправления и обучение и как их настроить.
+- [[Набор и автозамена|Typing-and-autocorrect-ru]]: как работают исправления и обучение, режим Incognito и как всё это настроить.
 - [[Клавиши и долгое нажатие|Keys-and-long-press-ru]]: буквы с диакритикой, пробел, клавиша удаления, цифровая клавиатура, звук и вибрация.
-- [[Панель и инструменты|Toolbar-and-tools-ru]]: панель над клавишами и все инструменты на ней.
-- [[Перевод и стиль|Translate-and-style-ru]]: Translate, Fix & style и ИИ-модель на устройстве.
-- [[Буфер обмена и эмодзи|Clipboard-and-emoji-ru]]: история буфера обмена, панель эмодзи и подсказки эмодзи.
-- [[Темы и внешний вид|Themes-and-look-ru]]: темы, фоны, формы клавиш, шрифты и подсветка.
-- [[Все настройки|Settings-ru]]: все настройки, страница за страницей.
+- [[Панель и инструменты|Toolbar-and-tools-ru]]: панель над клавишами, «Отменить» и «Повторить», изменение размера и все инструменты.
+- [[Перевод и стиль|Translate-and-style-ru]]: Translate, Fix & style и ИИ-модели на устройстве.
+- [[Буфер обмена и эмодзи|Clipboard-and-emoji-ru]]: история буфера обмена, панель эмодзи, подсказки эмодзи и смайлики.
+- [[Темы и внешний вид|Themes-and-look-ru]]: темы и режимы, фоны, формы и размеры клавиш, шрифты и подсветка.
+- [[Все настройки|Settings-ru]]: все настройки, страница за страницей, с обратной связью, резервной копией и обновлениями.
 - [[Конфиденциальность|Privacy-ru]]: что хранится и где, что уходит в интернет и как всё это стереть.
 - [[Вопросы и ответы|FAQ-ru]]
 
 ## Для участников
 - [[Сборка и участие|Contributing-ru]]: как собрать приложение, завести issue и открыть pull request.
 - [[Режим отладки и тестовые сборки|Debug-mode-and-dev-builds-ru]]
-- [[Планы|Roadmap-ru]]: что будет дальше. Актуальный план — в [вехах (milestones)](https://github.com/dm17ryk/SmartAIKeyboard/milestones) и на [доске проекта](https://github.com/users/dm17ryk/projects/6).
+- [[Планы|Roadmap-ru]]: что будет дальше. Актуальный план — в [вехах (milestones)](https://github.com/TypeGrain-SW/SmartAIKeyboard/milestones) и на [доске проекта](https://github.com/users/dm17ryk/projects/6).
 
 ## Коротко
 | | |
@@ -35,4 +35,5 @@ Typegrain — клавиатура для Android для любого языка
 | Перевод | Много языков, прямо на телефоне |
 | Android | 7.0 и новее. Для необязательной ИИ-модели на устройстве нужны Android 14 и телефон с 64-битным процессором ARM. |
 | Сеть | Для набора не нужна. Про то немногое, что выходит в интернет, и про то, когда это происходит, читайте в разделе [[Конфиденциальность\|Privacy-ru]]. |
-| Исходный код | Открыт для чтения (source-available, PolyForm Noncommercial 1.0.0), в [этом репозитории](https://github.com/dm17ryk/SmartAIKeyboard) |
+| Сборки | APK на [странице Releases](https://github.com/TypeGrain-SW/SmartAIKeyboard/releases), которые обновляются сами; скоро Google Play, без режима отладки и самообновления. |
+| Исходный код | Открыт для чтения (source-available, PolyForm Noncommercial 1.0.0), в [этом репозитории](https://github.com/TypeGrain-SW/SmartAIKeyboard) |

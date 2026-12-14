@@ -2,7 +2,7 @@
 
 # Translate and style
 
-Two tools work on the text you wrote: **Translate** and **Fix & style**. Both run on the phone. They work on the selected text, or on the whole field when nothing is selected. Both are hidden in password and private fields.
+Two tools work on the text you wrote: **Translate** and **Fix & style**. Both run on the phone. They work on the selected text, or on the whole field when nothing is selected. Both are hidden in password fields.
 
 ## Translate
 Tap **Translate** on the toolbar. The panel opens where the keys are.
@@ -40,17 +40,30 @@ Tap **Fix & style** on the toolbar. It needs the on-device AI model.
 
 - The first drop-down picks the **answer language**: **Same language** (the default), the keyboard's languages, or many others.
 - The second drop-down picks the **style**:
+  - **Your own:** type what to do with the text, such as "make it shorter and polite", and tap **Run**. Your last 8 instructions come back as chips to tap; ✕ deletes one. Nothing is kept in Incognito or in fields that ask the keyboard not to learn.
   - **Basic:** Fix errors (the default), Punctuation, Plain language.
   - **Tone:** Formal, Casual, Modern, Classic, Literary, Slang, Gen Z.
   - **For fun:** Yoda, Pirate, Shakespearean.
-  - **Slangs:** Феня, Одесский говор and Олбанский (Russian); Cockney, Thieves' cant, Polari, Scots, Aussie slang and 1920s jazz (English); סלנג צבאי and בטעם יידיש (Hebrew). A slang answers in its own language.
+  - **Slangs:** Феня, Одесский говор, Олбанский, Пушкин, Маяковский, Есенин and Винни-Пух (Russian); Cockney, Thieves' cant, Polari, Scots, Aussie slang, 1920s jazz, Elizabethan English, Hip-hop and Street talk (English); סלנג צבאי and בטעם יידיש (Hebrew). A slang answers in its own language.
+  - The poets, Hip-hop and Shakespearean answer as a poem, one line of verse per line. In a field of one line, such as a search box, the lines are joined with " / ".
 - The main button says what will happen: **Fix**, **Rewrite**, or **Translate** when the answer language differs.
 - **Insert** puts the answer in place of your text. **Add** puts it after your text. **Undo** takes the last insert back.
 - The status line says "Runs on this phone. Nothing leaves it."
 
+**Fix errors** and **Punctuation** are also tools of their own, pinned to the toolbar at first: one tap runs them at once, with no panel. See [[Toolbar and tools|Toolbar-and-tools]].
+
 ## The on-device AI model
-Fix & style, the AI engine of Translate, and Draw me (for words it does not know) use a language model that runs on the phone.
-- Download it once in **Settings > On-device AI** with **Download**. It is large (about 5 GB): use Wi-Fi. **Delete** removes it.
-- It needs Android 14 or newer and a 64-bit ARM processor. The page says whether this phone can run it, and on what: NPU, GPU or CPU.
-- **Try it** on the same page runs a style or a translation on a sample text, exactly as the keyboard does.
+Fix & style, Fix errors, Punctuation, the AI engine of Translate, and Draw me (for words it does not know) use a language model that runs on the phone.
+- The default model is Gemma 4 E4B. Download it once in **Settings > On-device AI > Change model**. It is large (about 5 GB): use Wi-Fi.
+- It needs Android 14 or newer and a 64-bit ARM processor. **Settings > On-device AI** says whether this phone can run it, names the model the keyboard runs now, with its size and where it last ran (NPU, GPU or CPU), and the panels that use it.
+- **Try it** on the same page runs a style or a translation on a sample text with that model, exactly as the keyboard does.
 - When the phone gets hot, the keyboard backs off and says "The phone is hot. Try again in a minute."
+
+### Other models
+**Change model** opens **Models**, where you pick the model the panel, the tools and AI translation use.
+- **Default:** Gemma 4 E4B. **Reset to default** goes back to it.
+- **Your models:** models you downloaded or added. **Add your own: a file or a link** takes a `.gguf` model file from the phone, or a download link.
+- **For this phone:** three picks that fit this phone, each downloaded with one tap.
+- **More models:** a catalogue of public GGUF text models from Hugging Face, with search, sort and **Filters**. A model's page lists its files, its license and a link to Hugging Face.
+- **Downloads** (at the top of Models) shows the models downloading, with pause, resume, cancel and retry, and the ones on this phone. Downloads wait for Wi-Fi unless you turn on **Use mobile data**.
+- Every model file is checked before it is listed: that it is a model, that the keyboard can write its chat format, and that the phone has room for it. A model that does not load goes back to Gemma with a message.

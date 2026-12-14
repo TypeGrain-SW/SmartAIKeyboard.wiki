@@ -15,16 +15,17 @@
 ב-Windows, כתבו את `sdk.dir` בקובץ `local.properties` עם לוכסנים רגילים (/), למשל `sdk.dir=C:/Users/you/AppData/Local/Android/Sdk`.
 
 ## איך העבודה מאורגנת
-- **כל שינוי מתחיל ב-issue.** השתמשו ב[טופס Bug או Feature](https://github.com/dm17ryk/SmartAIKeyboard/issues/new/choose).
+- **כל שינוי מתחיל ב-issue.** השתמשו ב[טופס Bug או Feature](https://github.com/TypeGrain-SW/SmartAIKeyboard/issues/new/choose).
 - לכל issue יש תוויות של **סוג** (`type: bug`, `type: feature` וכן הלאה), **תחום**, **עדיפות** ו**מאמץ** (`effort: S/M/L`), וגם **אבן דרך** (milestone), שהיא השלב שלו במפת הדרכים.
 - [לוח הפרויקט](https://github.com/users/dm17ryk/projects/6) מציג את הסטטוס של כל פריט (Backlog, Ready, In progress, In review, Done) ואת התאריכים המתוכננים שלו.
-- רעיונות ושאלות מקומם ב-[Discussions](https://github.com/dm17ryk/SmartAIKeyboard/discussions).
+- רעיונות ושאלות מקומם ב-[Discussions](https://github.com/TypeGrain-SW/SmartAIKeyboard/discussions).
 
 ## Pull requests
 1. צרו ענף מ-`master`, בשם `feat/...`, `fix/...` או `docs/...`.
 2. פתחו PR שבתיאור שלו כתוב `Closes #N`, ותנו לו את אבן הדרך ואת התוויות של ה-issue.
-3. ה-CI מריץ את בדיקות היחידה ובונה APK מסוג debug. סקירת קוד חייבת לעבור על הקומיט האחרון.
-4. כששניהם עוברים וכל שרשורי הסקירה נסגרו, ה-PR ממוזג ב-squash.
+3. ה-CI מריץ את בדיקות היחידה, בונה APK מסוג debug ומשווה את בדיקות צילומי המסך. סקירת קוד חייבת לעבור על הקומיט האחרון.
+4. pull request עם שינוי שהמשתמש רואה מוסיף הערת שינוי בתיקייה `changes/`; האפליקציה מציגה את ההערות ב-**About > What's new** וב-**Test guide**.
+5. כששניהם עוברים וכל שרשורי הסקירה נסגרו, ה-PR ממוזג ב-squash.
 
 ## רישיון התרומות
 - הקוד של Typegrain גלוי לכולם (source-available) תחת [PolyForm Noncommercial License 1.0.0](https://github.com/TypeGrain-SW/SmartAIKeyboard/blob/master/LICENSE), והוא לא קוד פתוח (open source). המחבר מציע גם [רישיונות מסחריים](https://github.com/TypeGrain-SW/SmartAIKeyboard/blob/master/COMMERCIAL.md).

@@ -5,14 +5,17 @@
 # התקנה והפעלה
 
 ## איך משיגים את האפליקציה
-- **קובץ ה-APK:** הורידו אותו מ[דף ה-Releases](https://github.com/dm17ryk/SmartAIKeyboard/releases), או השתמשו בקישור שקיבלתם.
-- **Google Play:** בקרוב. ראו את [אבן הדרך](https://github.com/dm17ryk/SmartAIKeyboard/milestones) *Google Play release*.
+- **קובץ ה-APK:** הורידו אותו מ[דף ה-Releases](https://github.com/TypeGrain-SW/SmartAIKeyboard/releases), או השתמשו בקישור שקיבלתם. [מדריך ההתקנה](https://github.com/TypeGrain-SW/SmartAIKeyboard/blob/master/docs/install-guide.he.md) עובר על זה צעד אחר צעד, באנגלית, ברוסית ובעברית.
+- **Google Play:** בקרוב. ראו את [אבן הדרך](https://github.com/TypeGrain-SW/SmartAIKeyboard/milestones) *Google Play release*. בגרסת Google Play אין Debug mode והיא לא מעדכנת את עצמה: Google Play מעדכן אותה.
 - **בנייה עצמית:** ראו [[בנייה ותרומה לפרויקט|Contributing-he]].
 
 ## התקנת ה-APK
 1. פתחו בטלפון את הקובץ שהורדתם, מההורדות של הדפדפן או מאפליקציית הקבצים.
 2. אם אנדרואיד אומר שהתקנות מהמקור הזה חסומות, הקישו על **הגדרות** בהודעה ואפשרו **התקנת אפליקציות לא מוכרות** לאותה אפליקציה (הדפדפן או מנהל הקבצים). אחר כך חזרו והקישו על **התקנה**.
 3. קובץ APK חדש יותר מאותו מקום מותקן באותה דרך, מעל הגרסה הישנה. ההגדרות והמילים שנלמדו נשארות.
+
+## שמירה על גרסה מעודכנת
+קובץ APK מדף ה-Releases מחפש שם גרסה חדשה פעם ביום, בלי חשבון. כשיוצאת גרסה חדשה, התראה וכרטיס ב-**Settings > About** מציעים אותה. **הורדה והתקנה** (Download and install) מוריד אותה, בודק את ה-checksum שלה (SHA-256) ומתקין אותה מעל הגרסה הישנה; ההגדרות, המילונים והמודלים שלכם נשארים.
 
 ## הפעלה
 1. פתחו את **Typegrain** מרשימת האפליקציות. נפתח דף הבית של ההגדרות.

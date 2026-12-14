@@ -6,7 +6,9 @@ The look pages (Themes, Background, Keys & look, Lights, Sound & vibration, Typi
 
 ## Themes
 **Settings > Themes** has more than 80 themes in 14 collections: Essentials, Signature, Monocolor, Multicolor, Gradient, Pastel, Morph, Classics, Vintage, Minimalist, Nature, Fruits, Gamer and Pride.
-- **Material You** follows your wallpaper colors on Android 12 and newer, and the phone's light or dark mode.
+- **Mode**, at the top of the page: **System** (the default) follows the phone's dark mode, **Light** and **Dark** pick a side, and **AMOLED** makes the dark side's background pure black and its keys darker.
+- Every theme has a light and a dark side, and the mode picks one. Each side keeps its theme's accent color and keys. The theme cards show the side the mode will use.
+- **Material You** follows your wallpaper colors on Android 12 and newer.
 - **Vintage** themes come with round typewriter keys in metal rims: picking one also picks its key shape, font and case.
 
 ## Background
@@ -24,17 +26,22 @@ The look pages (Themes, Background, Keys & look, Lights, Sound & vibration, Typi
 **Realism**
 - **Realistic mechanical keycaps:** keys drawn as real keycaps that go down when pressed.
 - **Entrance animation:** when the keyboard opens, the keycaps snap onto their switches, with the key sound.
-- **Keyboard case:** None, Plate, Aluminium, Plastic or Wood. A case takes the place of the background.
+- **Keyboard case:** None, Plate, Aluminium, Plastic or Wood. A case takes the place of the background, and its whole bottom rim shows above the phone's navigation bar. The Wood case is maple on a light side and walnut on a dark one.
 
 **Accents**
 - **Shift and Delete in the accent color**.
 - **Glowing spectrum letters**.
 
 **Size**
-- **Key height**, **Key width**, **Letter size**, **Space between keys** and **Key spring**.
+- **Large keys:** one tap sets the height to 130% and **Letter size** to 115%, for easier reading. Change the sliders from there as you like.
+- **Keyboard height:** from 70% to 140%. Dragging the dots at the left of the toolbar changes the same height while you type.
+- **Responsive keys** (on by default): the keys grow and shrink with the height, and above 100% their letters, icons, emoji and long-press options grow too. Off: the keys keep their size, and a taller keyboard leaves room below them.
+- **Key width**, **Letter size**, **Space between keys** and **Key spring**.
+- With a large system font, the letters on the keys grow up to 130% and stay clear of the corner symbols.
+- On a turned phone or a tablet the keys keep their shape: the keyboard keeps a sensible width in the middle of the screen, with its own background at the sides. A turned phone also gets a shorter keyboard.
 
 **Legends** (the letters on the keys)
-- **Font:** 25 fonts, with fonts for Latin, Cyrillic and Hebrew letters, and a choice of weight. Fonts with a cloud are downloaded when you tap them (this needs Google Play services). Letters a font does not have are drawn in a matching system font.
+- **Font:** 25 fonts, with fonts for Latin, Cyrillic and Hebrew letters, and a choice of weight. Each card shows its font as soon as the page opens. Fonts with a cloud are downloaded when you tap them (this needs Google Play services). Letters a font does not have are drawn in a matching system font.
 - **Symbols in the corner of keys**.
 - **Capital letters on keys:** capitals on the keys, while you still type small letters.
 
