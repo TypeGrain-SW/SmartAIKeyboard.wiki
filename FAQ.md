@@ -3,10 +3,10 @@
 # FAQ
 
 **Does it need the internet?**
-No. Typing, correction and learning all work offline. Only a few things go online, each only when you start it or turn it on: language pack and AI model downloads, font downloads, feedback and crash reports you send, the opt-in typing logs, and the links to GitHub. The one exception: release builds from GitHub look for an update once a day by themselves. See [[Privacy]].
+No. Typing, correction and learning all work offline. Only a few things go online, each only when you start it or turn it on: language pack and AI model downloads, font downloads, feedback and crash reports you send, the opt-in typing logs, and the links to GitHub. Two things go online by themselves: release builds from GitHub look for an update once a day, and Google ML Kit, once Translate has started it, may contact Google. See [[Privacy]].
 
 **Android warns that the keyboard "may collect all the text you type". Does it?**
-Android shows that warning for every keyboard. Typegrain keeps what it learns on the phone and does not send what you type anywhere, unless you turn on Debug mode or **Also send corrected words** (both off by default). See [[Privacy]].
+Android shows that warning for every keyboard. Typegrain keeps what it learns on the phone and does not send what you type anywhere, unless you send feedback, or turn on Debug mode or **Also send corrected words** (both off by default). See [[Privacy]].
 
 **Which languages can I type in?**
 Typegrain is meant for every language. Today the keys and dictionaries are ready for English, Russian and Hebrew, and more are coming. Translation already covers many more languages. Ask for your language with **Settings > Help & feedback > Request a feature**.

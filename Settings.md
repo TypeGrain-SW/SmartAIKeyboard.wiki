@@ -39,7 +39,7 @@ In builds with the developer's crash relay (release builds and the developer's t
 A build without the crash relay (one you build yourself) opens GitHub instead, with the build and the phone filled in for a bug.
 
 ## Backup and restore
-**Settings > Backup and restore** saves your settings, your saved words and what the keyboard learned from your typing to one file, and brings them back on this phone or a new one. It leaves out which long-press options you pick most, your own Fix & style instructions, the language per app and the Picture to art choices: those stay on each phone.
+**Settings > Backup and restore** saves your settings, your saved words and what the keyboard learned from your typing to one file, and brings them back on this phone or a new one. It leaves out which long-press options you pick most, your own Fix & style instructions, the language per app and the Picture to art choices, and your Debug mode, crash report, typing log and Beta versions switches: each phone asks for its own.
 - **Save to a file** asks whether to protect the file with a password. With a password, the file is encrypted; without one, anyone who opens the file can read your words. Keep the password safe: without it, nobody can open the file.
 - The file stays where you save it: on the phone, a memory card or a cloud folder you choose. Typegrain uploads nothing.
 - **Restore from a file** checks the whole file first and asks before it replaces anything. If any part is wrong, nothing changes.

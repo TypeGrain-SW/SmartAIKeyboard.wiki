@@ -10,7 +10,7 @@ Debug mode is for testers who help tune the keyboard. It is **off by default**; 
 - The logs go to the developer through the crash relay, once a day when the keyboard closes, on Wi-Fi or another unmetered network, into a folder named after a random **install id**, not after you or your phone. No GitHub token is needed for this. The logs waiting on the phone take at most 10 MB.
 - Logs are checked automatically by Typegrain's engine-debugging script. The developer does not read them; an AI agent looks only at the entries around a mistake the script found. They are deleted after 30 days.
 - Turning it off stops the full log and deletes its logs not sent yet. **Anonymous typing stats**, if you turned them on in Help & feedback, go on.
-- While it is on, new **dev builds** from the crash relay install by themselves when the keyboard closes, with no token, but only over a dev build. An app installed from a release build does not take them; the page then says "Dev builds install only over a dev build".
+- While it is on, new **dev builds** from the crash relay install by themselves when the keyboard closes, with no token, but only over a dev build. An app installed from a release build does not take them: with no GitHub token saved, tapping **Check for update** then shows "Dev builds install only over a dev build" on the status line under it.
 
 ## The page
 **Settings > Debug** has:

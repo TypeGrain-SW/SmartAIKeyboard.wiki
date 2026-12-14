@@ -2,7 +2,7 @@
 
 # Privacy
 
-**In short:** typing, correction and learning all happen on the phone, without the internet. The keyboard has no account, no analytics of our own and no ads, and it does not send what you type anywhere, unless you turn on Debug mode or **Also send corrected words**. The few things that go online are listed below: each only when you start it or turn it on, except the daily update check of release builds from GitHub.
+**In short:** typing, correction and learning all happen on the phone, without the internet. The keyboard has no account, no analytics of our own and no ads, and it does not send what you type anywhere, unless you send feedback, or turn on Debug mode or **Also send corrected words**. The few things that go online are listed below: each only when you start it or turn it on, except the daily update check of release builds from GitHub.
 
 ## What is stored on the phone
 All of it lives in the app's private storage, which other apps cannot read.
@@ -31,7 +31,7 @@ Uninstalling the app removes all of it.
 - **Settings > Dictionary & learning > Learned words** deletes single words.
 - Turning off **Keep a clipboard history** (in **Settings > Typing**) erases the history, pinned cards too.
 - **Remove photo** on the Background page deletes the photo copy.
-- **Settings > On-device AI** removes the AI models (in **Change model** or **Downloads**) and the language packs.
+- **Settings > On-device AI** removes the AI models (in **Models**, opened with **Change model**, or in **Downloads**) and the language packs.
 
 ## Backups
 Android can back up apps to your Google account and move them to a new phone. Typegrain leaves these out of both: the learned words, the clipboard history, the language per app, the Picture to art choices, the background photo, crash reports, waiting feedback messages, the AI models, the release updater's state, and all debug data (logs, the install id and the token). Your settings and recent emoji are still backed up. A backup made by an older build may hold learned words until the next backup replaces it.
@@ -49,7 +49,7 @@ Each of these happens only after you start it or turn it on, except the update c
 
 **On-device AI models: Hugging Face**
 - The default model (about 5 GB) and any other model are downloaded only when you tap **Download**, or add a download link yourself. By default downloads wait for Wi-Fi.
-- **Change model** asks Hugging Face for its list of public models when you open it and the saved list is more than a day old, or when you tap Refresh. A model's page asks Hugging Face for that model's details, so the request names the model. Hugging Face sees the phone's IP address, as any website does. If you saved a Hugging Face token for gated models, it goes with these requests and the downloads from Hugging Face; nothing else about you does.
+- **Models** (opened with **Change model**) asks Hugging Face for its list of public models when you open it and the saved list is more than a day old, or when you tap Refresh. A model's page asks Hugging Face for that model's details, so the request names the model. Hugging Face sees the phone's IP address, as any website does. If you saved a Hugging Face token for gated models, it goes with these requests and the downloads from Hugging Face; nothing else about you does.
 - After that, Fix & style, Fix errors, Punctuation, AI translations and Draw me run on the phone. Nothing you write leaves it.
 
 **Fonts**
@@ -69,7 +69,7 @@ Each of these happens only after you start it or turn it on, except the update c
 **Typing logs (off by default)**
 In **Settings > Help & feedback > Typing logs**, two switches can help the keyboard learn from real typing. Each asks first.
 - **Anonymous typing stats:** no words or text, only key timings, touch positions and correction counts.
-- **Also send corrected words:** on top of that, the word you typed and what it became, only when the keyboard corrected it or you undid it, with up to three other words it considered for the correction, and only common dictionary words.
+- **Also send corrected words:** on top of that, the word you typed and what it became, only when the keyboard corrected it, you undid a correction, a learned word was taken back or fixed, or you picked a suggestion; for a correction, also up to three other words it considered; and only common dictionary words.
 - They go once a day, on Wi-Fi or another unmetered network, through the developer's crash relay, under a random install id. Logs are checked automatically by Typegrain's engine-debugging script: the developer does not read them, and an AI agent looks only at the entries around a mistake the script found. They are deleted after 30 days. Turning a switch off deletes the logs not sent yet.
 - Nothing is logged from password, e-mail, web address or private fields, in Incognito, or while learning is off.
 
