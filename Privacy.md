@@ -2,7 +2,7 @@
 
 # Privacy
 
-**In short:** typing, correction and learning all happen on the phone, without the internet. The keyboard has no account, no analytics of our own and no ads, and it does not send what you type anywhere, unless you send feedback, or turn on Debug mode or **Also send corrected words**. The few things that go online are listed below: each only when you start it or turn it on, except the daily update check of release builds from GitHub.
+**In short:** typing, correction and learning all happen on the phone, without the internet. The keyboard has no account, no analytics of our own and no ads, and it does not send what you type anywhere, unless you send feedback, or turn on Debug mode or **Also send corrected words**. The few things that go online are listed below: each only when you start it or turn it on, except the daily update check of release builds from GitHub, and Google ML Kit, which once Translate has started it may contact Google by itself.
 
 ## What is stored on the phone
 All of it lives in the app's private storage, which other apps cannot read.
@@ -39,7 +39,7 @@ Android can back up apps to your Google account and move them to a new phone. Ty
 **Settings > Backup and restore** saves your settings, saved words and what the keyboard learned to a file, only when you tap **Save to a file**, and only where you choose. Typegrain uploads nothing. With a password the file is encrypted; without one, anyone who opens it can read your words. The file never holds your clipboard history, background photo, models, Debug mode, tokens, logs or crash reports. It also leaves out which long-press options you pick most, your own Fix & style instructions, the language per app and the Picture to art choices.
 
 ## When the app goes online
-Each of these happens only after you start it or turn it on, except the update check of release builds from GitHub, which runs by itself once a day (see **Updates** below).
+Each of these happens only after you start it or turn it on, except the update check of release builds from GitHub, which runs by itself once a day (see **Updates** below), and Google ML Kit, which once Translate has started it may contact Google by itself (see the Translate panel below).
 
 **Translate panel: Google ML Kit**
 - The translation runs on the phone. Your text is not sent to Google.
