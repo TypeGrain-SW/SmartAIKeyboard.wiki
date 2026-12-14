@@ -19,7 +19,7 @@
 | **Keys & look** | **Key shape** עם **Corner rounding**, **3D height** ו-**Reset to the shape's own**. **Realism:** Realistic mechanical keycaps, Entrance animation, Keyboard case. **Accents:** Shift and Delete in the accent color, Glowing spectrum letters. **Size:** מקשים גדולים, גובה המקלדת, מקשים לפי הגובה, Key width, Letter size, Space between keys, Key spring. **Legends:** Font ועובי הגופן, Symbols in the corner of keys, Capital letters on keys. |
 | **Lights** | **Backlight:** Backlight brightness, Function key legends. **RGB effects** ו-Light brightness. **Reflections and pressed key:** Reflections, Reflection strength, Color the pressed key, Pressed key color, Use the theme's accent color, Use the color of the app you type in, Keep Shift lit while it is on. |
 | **Sound & vibration** | **Sound:** צליל המקשים, Sound volume, Mute when the phone is silent, Try it. **Vibration:** Vibration, Vibrate on key release too. **Space bar:** Own strength for the space bar, Space bar vibration. **Ticks:** Tick while moving the cursor, Tick while deleting. ראו [[מקשים ולחיצה ארוכה\|Keys-and-long-press-he]]. |
-| **Typing** | **Typing:** Capitalize the start of sentences, אות גדולה בשמות, Double space types a period, Hold space and slide to move the cursor, מחיקה מואצת בהחזקה, Enlarged letter while pressing, הבחירה הנפוצה ראשונה בלחיצה ארוכה. **ליד מקש הרווח:** מקש פסיק, מקש נקודה. **Language:** Each app's own, Last used או Always one. **One-handed mode:** Off, Left או Right. **Privacy:** Incognito. **Clipboard:** Keep a clipboard history, וכמה זמן נשמרות העתקות (15 min, 1 hour, 6 hours). **Toolbar:** Group the tools. |
+| **Typing** | **Typing:** Capitalize the start of sentences, אות גדולה בשמות, Double space types a period, Hold space and slide to move the cursor, מחיקה מואצת בהחזקה, Enlarged letter while pressing, הבחירה הנפוצה ראשונה בלחיצה ארוכה, משך לחיצה ארוכה. **ליד מקש הרווח:** מקש פסיק, מקש נקודה. **Language:** Each app's own, Last used או Always one. **One-handed mode:** Off, Left או Right. **Privacy:** Incognito. **Clipboard:** Keep a clipboard history, וכמה זמן נשמרות העתקות (15 min, 1 hour, 6 hours). **Toolbar:** Group the tools. |
 | **Autocorrect & suggestions** | **Autocorrect:** Off, Gentle, Normal או Strong. **Suggestions:** Personal suggestions, Emoji suggestions, סמיילים ↔ אימוג׳י. ראו [[הקלדה ותיקון אוטומטי\|Typing-and-autocorrect-he]]. |
 | **Dictionary & learning** | **Learning:** Learn from my typing. **Saved words:** הכניסה לדף **Learned words**. **Start over:** Forget everything learned. |
 | **Learned words** | נפתח מ-Dictionary & learning: המילים לפי שפה, Search, Newest או Most used, Add word, Keep, Edit, Delete, ו-Removed עם Restore. |
@@ -58,6 +58,7 @@
 - Language: **Each app's own**.
 - Capitalize the start of sentences, אות גדולה בשמות, Double space types a period, Hold space and slide to move the cursor, מחיקה מואצת בהחזקה, מקש פסיק, מקש נקודה: **פועלים**.
 - הבחירה הנפוצה ראשונה בלחיצה ארוכה, Incognito: **כבויים**.
+- משך לחיצה ארוכה: **300 אלפיות שנייה** (מ-150 עד 800).
 - Mode: **System**. גובה המקלדת: **100%** (מ-70% עד 140%). מקשים לפי הגובה: **פועל**.
 - Offer to report crashes: **פועל**. Send crash reports automatically, סטטיסטיקת הקלדה אנונימית, לשלוח גם מילים שתוקנו: **כבויים**. Debug mode: **כבוי**.
 

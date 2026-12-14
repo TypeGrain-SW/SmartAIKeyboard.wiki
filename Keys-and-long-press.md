@@ -9,6 +9,7 @@
 - **Symbols in the corner of keys** (in **Settings > Keys & look**) shows on each key the symbol you get by holding it.
 - With **Shift** on, accented letters come out as capitals. Letters with no single capital form, such as `ß`, stay as they are.
 - **Most picked long-press option first** (in **Settings > Typing**, off by default): the letter or symbol you pick most often on a key sits right above your finger, once you have picked it twice. It is counted on this phone only, never in Incognito or private fields. **Forget everything learned** clears the counts.
+- **Long-press time** (in **Settings > Typing**, 150 to 800 ms in steps of 50, 300 ms by default): how long you hold a key before its other characters pop up, and how long you hold the space bar before the cursor slide starts. Shorter opens them sooner; longer keeps them from opening by mistake. Holding Shift for caps lock and the repeat of a held Delete keep their own times.
 
 ## The bottom row
 **123** (or **ABC** on the symbol pages), the **emoji key**, comma, the space bar, period and **Enter**. Enter shows what it will do in the app: send, search, go, next or a new line.
